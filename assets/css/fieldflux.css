@@ -440,3 +440,6 @@ img, svg { max-width: 100%; display: block; }
   .nav__actions{display:none}
   .ffx-mobile-nav{display:block}
 }
+
+/* Fit the six-link primary navigation at intermediate desktop widths. */
+@media (min-width:901px) and (max-width:1150px){.nav__inner{gap:16px}.nav__links{gap:14px}.nav__links a{white-space:nowrap;font-size:.85rem}.nav__actions{gap:8px}.brand__word{letter-spacing:.12em}}
