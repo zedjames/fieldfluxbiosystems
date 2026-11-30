@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CHROME = shutil.which("google-chrome") or shutil.which("google-chrome-stable") or shutil.which("chromium")
 PROBE = r"""
 <script>
-window.addEventListener("load",()=>setTimeout(()=>{
+setTimeout(()=>{
  const header=document.querySelector('header[data-ffx-discovery]');
  const visible=e=>!!e&&getComputedStyle(e).visibility!=="hidden"&&getComputedStyle(e).display!=="none"&&e.getBoundingClientRect().width>0&&e.getBoundingClientRect().height>0;
  const targets=["definition-of-health.html","science.html","drtt.html","notebook.html"];
@@ -20,14 +20,14 @@ window.addEventListener("load",()=>setTimeout(()=>{
  const opened=visible(menu);if(opened) menu.querySelector("summary").click();
  const mobileLinks=targets.map(h=>visible(menu.querySelector('a[href="'+h+'"]')));
  const pre=document.createElement("pre");pre.id="nav-probe";pre.textContent=JSON.stringify({width:innerWidth,scroll:document.documentElement.scrollWidth,headerWidth:header.scrollWidth,primary:visible(primary),quick:visible(quick),entries,opened:opened&&menu.open,mobileLinks});document.body.appendChild(pre);
-},100));
+},100);
 </script>
 """
 def run(page,width):
     tmp=ROOT/(".nav-probe-"+page)
     try:
         tmp.write_text((ROOT/page).read_text(encoding="utf-8").replace("</body>",PROBE+"</body>"),encoding="utf-8")
-        proc=subprocess.run([CHROME,"--headless=new","--disable-gpu","--no-sandbox","--no-first-run","--disable-dev-shm-usage","--virtual-time-budget=2000",f"--window-size={width},900","--dump-dom",tmp.as_uri()],capture_output=True,encoding="utf-8",errors="replace",timeout=35)
+        proc=subprocess.run([CHROME,"--headless=new","--disable-gpu","--no-sandbox","--no-first-run","--disable-dev-shm-usage","--host-resolver-rules=MAP * ~NOTFOUND","--disable-background-networking","--virtual-time-budget=5000",f"--window-size={width},900","--dump-dom",tmp.as_uri()],capture_output=True,encoding="utf-8",errors="replace",timeout=35)
         match=re.search(r'<pre id="nav-probe">(.*?)</pre>',proc.stdout,re.DOTALL)
         assert proc.returncode==0 and match, (page,width,proc.stderr[-1000:])
         result=json.loads(html.unescape(match[1]))
