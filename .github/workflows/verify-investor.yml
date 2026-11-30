@@ -6,6 +6,7 @@ on:
       - investors.html
       - assets/css/investor-stable.css
       - assets/css/fieldflux.css
+      - assets/css/site-navigation.css
       - assets/js/fieldflux-world.js
       - assets/js/fieldflux-nav-world.js
       - assets/css/fieldflux-nav-world.css
@@ -17,6 +18,7 @@ on:
       - investors.html
       - assets/css/investor-stable.css
       - assets/css/fieldflux.css
+      - assets/css/site-navigation.css
       - assets/js/fieldflux-world.js
       - assets/js/fieldflux-nav-world.js
       - assets/css/fieldflux-nav-world.css
