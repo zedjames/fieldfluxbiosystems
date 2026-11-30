@@ -9,6 +9,13 @@ on:
       - "scripts/verify_health_zh.py"
       - "research.html"
       - "definition-of-health.html"
+      - "drtt.html"
+      - "assets/css/drtt-science.css"
+      - "scripts/verify_drtt_science.py"
+      - "platform.html"
+      - "products.html"
+      - "science.html"
+      - "investors.html"
       - "assets/css/definition-of-health.css"
       - "sitemap.xml"
       - "scripts/verify_health_definition_seo.py"
@@ -112,6 +119,10 @@ jobs:
       - name: Enforce six active Health papers and preserved historical URLs
         if: github.event_name != 'push' || steps.freshness.outputs.run_verify == 'true'
         run: python3 scripts/verify_ffb_publication_scope.py
+
+      - name: Validate DRTT scientific presentation and discovery
+        if: github.event_name != 'push' || steps.freshness.outputs.run_verify == 'true'
+        run: python3 scripts/verify_drtt_science.py
 
       - name: Validate guided Understanding Health lesson library
         if: github.event_name != 'push' || steps.freshness.outputs.run_verify == 'true'
