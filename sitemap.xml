@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fieldfluxbiosystems.com/</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://fieldfluxbiosystems.com/definition-of-health.html</loc><lastmod>2026-10-11</lastmod></url>
-  <url><loc>https://fieldfluxbiosystems.com/science.html</loc></url>
-  <url><loc>https://fieldfluxbiosystems.com/research.html</loc><lastmod>2026-10-11</lastmod></url>
+  <url><loc>https://fieldfluxbiosystems.com/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://fieldfluxbiosystems.com/definition-of-health.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://fieldfluxbiosystems.com/science.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://fieldfluxbiosystems.com/research.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://fieldfluxbiosystems.com/research-representation-sufficiency-prospective-health.html</loc></url>
   <url><loc>https://fieldfluxbiosystems.com/research-representation-sufficiency-prospective-health.pdf</loc></url>
   <url><loc>https://fieldfluxbiosystems.com/research-information-provenance-conservative-enrichment-prospective-health.pdf</loc></url>
@@ -14,10 +14,10 @@
   <url><loc>https://fieldfluxbiosystems.com/making-of-an-observable.html</loc></url>
   <url><loc>https://fieldfluxbiosystems.com/one-plus-one.html</loc></url>
   <url><loc>https://fieldfluxbiosystems.com/make-the-signal-fail.html</loc></url>
-  <url><loc>https://fieldfluxbiosystems.com/platform.html</loc></url>
-  <url><loc>https://fieldfluxbiosystems.com/products.html</loc></url>
+  <url><loc>https://fieldfluxbiosystems.com/platform.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://fieldfluxbiosystems.com/products.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://fieldfluxbiosystems.com/about.html</loc></url>
-  <url><loc>https://fieldfluxbiosystems.com/investors.html</loc></url>
+  <url><loc>https://fieldfluxbiosystems.com/investors.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://fieldfluxbiosystems.com/careers.html</loc></url>
   <url><loc>https://fieldfluxbiosystems.com/ethics.html</loc></url>
   <url><loc>https://fieldfluxbiosystems.com/contact.html</loc></url>
@@ -27,7 +27,7 @@
   <url><loc>https://fieldfluxbiosystems.com/research-constitutive-continuation-capacity.pdf</loc></url>
   <url><loc>https://fieldfluxbiosystems.com/research-prospective-health-across-contexts.html</loc></url>
   <url><loc>https://fieldfluxbiosystems.com/research-prospective-health-across-contexts.pdf</loc></url>
-  <url><loc>https://fieldfluxbiosystems.com/notebook.html</loc></url>
+  <url><loc>https://fieldfluxbiosystems.com/notebook.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://fieldfluxbiosystems.com/question-behind-our-research.html</loc></url>
   <url><loc>https://fieldfluxbiosystems.com/research-atlas.html</loc></url>
   <url><loc>https://fieldfluxbiosystems.com/research-series-health-formally-defined.html</loc><lastmod>2026-10-11</lastmod></url>
@@ -66,4 +66,5 @@
   <url><loc>https://fieldfluxbiosystems.com/measuring-biological-capacity.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://fieldfluxbiosystems.com/what-gives-a-measurement-its-physical-meaning.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://fieldfluxbiosystems.com/temporal-organization-of-biological-function.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://fieldfluxbiosystems.com/drtt.html</loc><lastmod>2026-11-30</lastmod></url>
 </urlset>
