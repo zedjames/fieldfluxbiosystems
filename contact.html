@@ -50,11 +50,12 @@
     .contact-lines dd { margin:0 0 24px; font-size:1.02rem; line-height:1.5; }
     .contact-lines dd a { color:var(--navy); }
   </style>
+<link rel="stylesheet" href="assets/css/site-navigation.css?v=1">
 </head>
 <body>
 
   <!-- ===================== NAV ===================== -->
-  <header class="nav">
+  <header class="nav" data-ffx-discovery="1">
     <div class="wrap nav__inner">
       <a class="brand" href="index.html" aria-label="Fieldflux Biosystems — home">
         <svg class="brand__mark" viewBox="0 0 100 100" style="color:var(--navy)" aria-hidden="true">
@@ -70,17 +71,21 @@
         <span class="brand__word">FIELDFLUX&nbsp;BIOSYSTEMS</span>
       </a>
       <nav class="nav__links" aria-label="Primary">
+        <a href="definition-of-health.html">Health</a>
+        <a href="science.html">Science</a>
+        <a href="drtt.html">DRTT</a>
         <a href="platform.html">Technology</a>
         <a href="products.html">Products</a>
         <a href="research.html">Publications</a>
+        <a href="notebook.html">Notebook</a>
         <a href="about.html">About</a>
         <a href="investors.html">Investors</a>
-      </nav>
+      </nav><details class="ffx-mobile-nav"><summary>Menu <span aria-hidden="true">☰</span></summary><nav class="ffx-mobile-nav__links" aria-label="Mobile navigation"><a href="index.html">Home</a><a href="definition-of-health.html">Health</a><a href="science.html">Science</a><a href="drtt.html">DRTT</a><a href="platform.html">Technology</a><a href="products.html">Products</a><a href="research.html">Publications</a><a href="notebook.html">Notebook</a><a href="about.html">About</a><a href="investors.html">Investors</a><a href="understanding-health.html">Understanding Health</a><a href="contact.html" aria-current="page">Contact</a><a href="careers.html">Careers</a></nav></details>
       <div class="nav__actions">
         <a class="btn btn--ghost btn--sm" href="contact.html" style="color:var(--ink)">Get in touch</a>
       </div>
     </div>
-  </header>
+  <nav class="ffx-quick-links" aria-label="Science shortcuts"><div class="wrap"><a href="definition-of-health.html">Health</a><a href="science.html">Science</a><a href="drtt.html">DRTT</a><a href="notebook.html">Notebook</a></div></nav></header>
 
   <!-- ===================== PAGE HERO ===================== -->
   <section class="page-hero">

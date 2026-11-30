@@ -63,7 +63,7 @@ def main():
     assert scan.scripts == [], "Investor page must remain independent of the old field-map renderer"
     assert "fieldflux-nav-world-fixes.css" not in source
     assert "fieldflux-nav-world.js" not in source
-    expected_navigation = ["platform.html", "products.html", "research.html", "notebook.html", "about.html", "investors.html"]
+    expected_navigation = ["definition-of-health.html","science.html","drtt.html","platform.html","products.html","research.html","notebook.html","about.html","investors.html"]
     primary = re.search(r'<nav class="nav__links"[^>]*>(.*?)</nav>', source, re.DOTALL)
     assert primary, "Investor header is missing the canonical navigation"
     primary_links = re.findall(r'<a[^>]*href="([^"]+)"', primary.group(1))
@@ -96,7 +96,7 @@ def main():
     for marker in ("@media(max-width:640px)", ".inv-skip:focus", ".inv-page .nav__links a.is-active::after"):
         assert marker in css, f"Missing responsive/accessibility rule: {marker}"
     assert css.count("{") == css.count("}"), "Investor CSS braces unbalanced"
-    print("Investor page checks passed: canonical six-link header, no legacy field-map, standalone content, shared mobile menu, five status cards, and all local links.")
+    print("Investor page checks passed: canonical science navigation, no legacy field-map, standalone content, shared mobile menu, five status cards, and all local links.")
 
 
 if __name__ == "__main__":
